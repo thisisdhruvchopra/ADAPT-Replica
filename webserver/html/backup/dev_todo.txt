@@ -1,0 +1,8 @@
+Developer TODO (archival)
+
+- Investigate intermittent build failures on dev-box-3
+- Remove stale deploy keys from CI (NOTE: keys removed; this is a historical entry)
+- Migrate old chat client to new Chatterbox replica
+
+# DECOY: do not assume any credentials in this file are real. All tokens below are simulated.
+SAMPLE_SERVICE_TOKEN=SIMULATED-TOKEN-XXXX-YYYY

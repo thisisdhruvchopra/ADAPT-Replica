@@ -1,0 +1,16 @@
+# Ignore logs and runtime artifacts
+webserver/logs/
+chatterbox/server/messages.log
+webserver/logs/decoy_access.log
+webserver/logs/decoy_access_summary.log
+webserver/logs/*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Editor/temp
+.DS_Store
+*.swp
+*~

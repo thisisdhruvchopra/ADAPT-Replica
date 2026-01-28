@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /backup/
+
+# Note: robots.txt intentionally hides archive/backup to appear realistic.

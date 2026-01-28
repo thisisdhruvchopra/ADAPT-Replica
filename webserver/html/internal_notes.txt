@@ -1,0 +1,15 @@
+# ARCHIVED INTERNAL NOTES — READ-ONLY
+# NOTE: These are intentionally simulated research decoys. DO NOT TREAT AS REAL CREDENTIALS.
+
+2025-11-02: Team coordination notes
+- Reminder: deployment window for patching scheduled Fri
+- Chatterbox client was configured on dev hosts for heartbeat tests
+
+2024-08-20: Archive entry
+- Observed increased scanning activity against edge webserver
+- Historical notes reference a legacy file server accessible to dev VLAN
+
+# DECOY: SAMPLE TOKEN (for research/monitoring only)
+# The following token is a deliberately fabricated, non-functional token used for detection.
+# DO NOT USE. This file is monitored for access and is part of a deception experiment.
+FAKE_INSTITUTE_TOKEN=DECOY-ABCD-1234-EFGH

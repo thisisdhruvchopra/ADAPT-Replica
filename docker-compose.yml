@@ -1,0 +1,36 @@
+version: '3.8'
+
+services:
+  web:
+    build: ./webserver
+    container_name: research_web
+    ports:
+      - "8081:80" # map container HTTP to host port 8081 (adjust locally)
+    volumes:
+      - ./webserver/logs:/usr/local/apache2/logs:rw
+      - ./webserver/html:/usr/local/apache2/htdocs:ro
+    networks:
+      - research_net
+    restart: unless-stopped
+
+  chatterbox:
+    image: python:3.11-slim
+    container_name: chatterbox_server
+    working_dir: /opt/chatterbox/server
+    volumes:
+      - ./chatterbox/server:/opt/chatterbox/server:rw
+      - ./chatterbox/server/messages.log:/opt/chatterbox/server/messages.log:rw
+    ports:
+      - "8080:8080" # Chatterbox server API
+    command: ["/bin/sh", "-c", "pip install --no-cache-dir flask >/dev/null 2>&1 || true; python chatterbox_server.py"]
+    networks:
+      - research_net
+    restart: unless-stopped
+
+networks:
+  research_net:
+    driver: bridge
+
+# NOTES:
+# - This Compose file is intended for local, isolated research deployments only.
+# - Ports map to host for convenience (8081 -> web, 8080 -> chatterbox). Restrict or remove port mappings when deploying to public/cloud environments.

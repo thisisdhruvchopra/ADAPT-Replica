@@ -1,0 +1,7 @@
+Legacy Access Notes (archival)
+
+- Legacy file server served read-only export of project archives
+- Historical trust relationships existed between the web edge and internal app servers
+- Access method historically used: internal administrative console (access removed)
+
+# This file intentionally contains high-level context rather than credentials or instructions.
